@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/thesentientproject/.github/main/assets/logo-mark.png" alt="Sentient — The Sentient Project" width="84" />
+
 <picture>
   <img src="https://raw.githubusercontent.com/thesentientproject/.github/main/assets/org-banner.svg" alt="The Sentient Project" width="100%" />
 </picture>
